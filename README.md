@@ -1,4 +1,4 @@
-### Royal Blue Casino – Gambling Room
+# Royal Blue Casino – Gambling Room
 
 PHP spletna aplikacija za igro s kockami za tri igralce. Vsak met animirano prikaže kocke in seštevek, na koncu pa se prikaže zmagovalni oder s konfeti ognjemetom.
 
